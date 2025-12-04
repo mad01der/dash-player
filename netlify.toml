@@ -1,0 +1,11 @@
+# Netlify 配置文件
+[build]
+  # 这是纯静态网站，无需构建
+  publish = "."
+
+[[redirects]]
+  # 将所有请求重定向到 index.html（用于 SPA）
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
